@@ -38,8 +38,8 @@ rpm-ostree rebase fedora:fedora/41/x86_64/kinoite
 Die Benennung erfolgt dabei nach dem Schema `fedora:fedora/$RELEASE/$ARCH/$DESKTOP`. Der Desktop behält hier den ursprünglichen Codenamen. Soll heissen:
  * Gnome heisst Silverblue
  * Plasma heisst Kinoite
- * Budgie heisst Onyx
- * Sway heisst Sericea
+ * Budgie heisst Onyx *(ab nächster Fedora-Version doch wieder Budgie)*
+ * Sway heisst Sericea *(ab nächster Fedora-Version doch wieder Sway)*
  
 Die logische Schlussfolgerung daraus ist, dass man mit dem Befehl `rpm-ostree rebase fedora:fedora/41/x86_64/onyx` von KDE Plasma nach Budgie wechselt. Wenn's es einem nicht gefällt, kann man ja mit `rpm-ostree rollback` und einem Reboot wieder zurück wechseln.
 
