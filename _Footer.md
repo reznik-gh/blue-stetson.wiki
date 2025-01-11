@@ -1,0 +1,1 @@
+Alle Texte hier wurden nach besten Wissen und Gewissen erstellt. Bei Fragen erreicht ihr mich auf [Mastodon](https://dizl.de/@reznik) oder in der [Matrix](https://matrix.to/#/@reznik:tchncs.de).
