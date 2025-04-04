@@ -12,4 +12,5 @@ Dafür habe ich 3 Tools gefunden. Alle sind Terminal-basiert & in den Repos:
 1. Rdfind
 2. Fdupes
 3. FSlint
+
 Letzteres soll sogar eine GUI haben, habe ich aber nie ausprobiert.
