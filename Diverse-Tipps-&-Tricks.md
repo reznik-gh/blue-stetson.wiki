@@ -31,5 +31,5 @@ sudo groupmod -n $NEW_NAME $OLD_NAME
 **Bei Bedarf** User UID ändern:
 ```bash
 sudo usermod -u $UID $NEW_NAME
-
+```
 **Quelle:** [Serverlab.ca](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-rename-linux-users-and-their-home-directory/) :gb:
