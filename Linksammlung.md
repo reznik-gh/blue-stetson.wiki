@@ -13,4 +13,7 @@ Hier landen Links, die ich sonst nirgendwo einsortieren konnte oder die ich mir 
 + [Using Automatic Updates on Atomic Desktops](https://miabbott.github.io/2018/06/13/rpm-ostree-automatic-updates.html)
 + [How to make a new rpm-ostree desktop variant in Fedora?](https://tim.siosm.fr/blog/2023/06/21/rpm-ostree-variants-fedora/)
 ----
+Ohne Bezug zu diesem Projekt:
 + [Html -> Pdf](https://wkhtmltopdf.org/)
++ [Filen](https://filen.io/)
++ [Jotta Cloud](https://jottacloud.com/en/)
